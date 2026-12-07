@@ -22,3 +22,4 @@ Findike is the artist name of Emrah Fındık, a Germany-born Turkish DJ and elec
 - **Facebook:** https://www.facebook.com/findikeofficial/
 - **Frisky Radio:** https://flowmusic.one/findike-undiscovered-episode-04/
 - **Flow Music:** https://frisky.fm/artist/findike/38781
+- **Official Live Sets:** https://findike.com/live-sets/
